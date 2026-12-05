@@ -15,6 +15,9 @@ on:
       caption:
         required: false
         type: string
+      template_id:
+        required: false
+        type: string
       callback_webhook:
         required: false
         type: string
@@ -36,6 +39,9 @@ jobs:
         run: npm install
 
       - name: Render IG Card
+        env:
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
+          TEMPLATE_ID: ${{ inputs.template_id }}
         run: |
           IMG_URL="${{ inputs.image_url }}"
           if [ -z "$IMG_URL" ]; then
@@ -43,13 +49,21 @@ jobs:
           fi
           HEADING_TXT="${{ inputs.heading }}"
           if [ -z "$HEADING_TXT" ]; then
-            HEADING_TXT="Cricket Update"
+            HEADING_TXT="क्रिकेट अपडेट"
           fi
           QUOTE_TXT="${{ inputs.quote }}"
           if [ -z "$QUOTE_TXT" ]; then
-            QUOTE_TXT="Latest match highlights and updates"
+            QUOTE_TXT="ताज़ा मैच हाइलाइट्स और बड़ी खबरें।"
           fi
           node render_card.js "$IMG_URL" "$HEADING_TXT" "$QUOTE_TXT"
+
+      - name: Upload IG Card Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ig-card-preview-${{ github.run_number }}
+          path: output/ig_card.png
+          if-no-files-found: ignore
 
       - name: Upload to WordPress Media
         id: wp_upload
