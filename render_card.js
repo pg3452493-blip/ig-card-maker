@@ -90,17 +90,17 @@ async function generateCard({ imageUrl, heading, quote, outputPath, templateId }
 
   const browser = await puppeteer.launch({
     headless: "new",
-    args: ["--no-sandbox", "--disable-setuid-sandbox"]
+    args: ["--no-sandbox", "--disable-setuid-sandbox", "--disable-dev-shm-usage"]
   });
 
   try {
     const page = await browser.newPage();
-    page.setDefaultTimeout(15000);
+    page.setDefaultTimeout(60000);
     await page.setUserAgent(
       "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
     );
     await page.setViewport({ width: 1080, height: 1350, deviceScaleFactor: 1 });
-    await page.setContent(html, { waitUntil: "networkidle2", timeout: 15000 });
+    await page.setContent(html, { waitUntil: "domcontentloaded", timeout: 60000 });
 
     await page.evaluate(async () => {
       const fontsReady = document.fonts && document.fonts.ready
@@ -121,7 +121,7 @@ async function generateCard({ imageUrl, heading, quote, outputPath, templateId }
 
       await Promise.race([
         Promise.all([fontsReady, imgsReady]),
-        new Promise((res) => setTimeout(res, 8000))
+        new Promise((res) => setTimeout(res, 10000))
       ]);
     });
 
