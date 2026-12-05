@@ -42,6 +42,17 @@
     -webkit-box-orient: vertical;
   }
 
+  .red-q-open,
+  .red-q-close {
+    position: absolute;
+    color: #ef4444;
+    font-weight: 900;
+    line-height: 0.65;
+    pointer-events: none;
+    z-index: 5;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+  }
+
   .logo-badge {
     display: inline-flex;
     align-items: center;
@@ -84,10 +95,10 @@
   .t1 .player-circle img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 18%; transform: scale(1.15); border: 3px solid #07132b; display: block; }
   .t1 .red-box { flex: 1; min-width: 0; min-height: 124px; background: linear-gradient(90deg, #b91c1c 0%, #dc2626 60%, #991b1b 100%); border: 2.5px solid #f5b727; border-radius: 18px; padding: 12px 22px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
   .t1 .heading-text { font-size: 42px; font-weight: 900; line-height: 1.2; -webkit-line-clamp: 2; }
-  .t1 .quote-box { flex: 1; min-height: 0; background: rgba(13, 31, 65, 0.97); border: 2px solid rgba(245, 183, 39, 0.5); border-radius: 22px; padding: 18px 28px; position: relative; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
-  .t1 .q-open { position: absolute; top: 8px; left: 16px; font-size: 50px; line-height: 0.7; color: #ef4444; font-weight: 900; }
-  .t1 .q-close { position: absolute; bottom: 2px; right: 16px; font-size: 50px; line-height: 0.6; color: #ef4444; font-weight: 900; }
-  .t1 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.35; color: #f8fafc; padding: 6px 26px; -webkit-line-clamp: 5; }
+  .t1 .quote-box { flex: 1; min-height: 0; background: rgba(13, 31, 65, 0.97); border: 2px solid rgba(245, 183, 39, 0.5); border-radius: 22px; padding: 18px 54px; position: relative; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+  .t1 .red-q-open { top: 10px; left: 14px; font-size: 62px; }
+  .t1 .red-q-close { bottom: 2px; right: 14px; font-size: 62px; }
+  .t1 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.35; color: #f8fafc; -webkit-line-clamp: 4; }
 
   /* 2. Gold Quote Spotlight */
   .t2 { flex-direction: column; background: linear-gradient(180deg, #071738 0%, #040d21 100%); }
@@ -100,10 +111,11 @@
   .t2 .circle img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t2 .pill { flex: 1; min-width: 0; background: #c81e1e; border: 2.5px solid #f5b727; border-radius: 16px; padding: 12px 22px; overflow: hidden; }
   .t2 .heading-text { font-size: 40px; font-weight: 900; -webkit-line-clamp: 2; line-height: 1.2; }
-  .t2 .body-area { flex: 1; padding: 16px 38px 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+  .t2 .body-area { flex: 1; padding: 18px 54px 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; position: relative; overflow: hidden; }
   .t2 .gold-line { width: 85%; height: 3.5px; background: #f5b727; flex-shrink: 0; }
-  .t2 .big-q { font-size: 68px; line-height: 0.7; color: #f5b727; font-weight: 900; margin-top: 12px; }
-  .t2 .quote-text { font-size: 38px; font-weight: 700; line-height: 1.38; margin: 12px 0 16px; -webkit-line-clamp: 5; }
+  .t2 .red-q-open { top: 30px; left: 16px; font-size: 74px; }
+  .t2 .red-q-close { bottom: 32px; right: 16px; font-size: 74px; }
+  .t2 .quote-text { font-size: 38px; font-weight: 700; line-height: 1.38; margin: 16px 0; -webkit-line-clamp: 5; }
 
   /* 3. Breaking News Slanted Ribbon */
   .t3 { background: #061024; }
@@ -114,7 +126,10 @@
   .t3 .ribbon { align-self: flex-start; background: #dc2626; color: #fff; font-size: 28px; font-weight: 900; padding: 8px 24px; transform: skewX(-10deg); border-left: 6px solid #f5b727; }
   .t3 .heading-text { font-size: 52px; font-weight: 900; line-height: 1.18; color: #ffd54f; -webkit-line-clamp: 2; }
   .t3 .gold-bar { width: 100%; height: 4px; background: #f5b727; }
-  .t3 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #f8fafc; -webkit-line-clamp: 4; }
+  .t3 .quote-wrap { position: relative; padding: 6px 46px 4px; background: rgba(8, 18, 38, 0.78); border-radius: 16px; border: 1.5px solid rgba(239, 68, 68, 0.45); }
+  .t3 .red-q-open { top: 4px; left: 10px; font-size: 56px; }
+  .t3 .red-q-close { bottom: -4px; right: 10px; font-size: 56px; }
+  .t3 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #f8fafc; -webkit-line-clamp: 3; }
 
   /* 4. TV Broadcast Lower-Third */
   .t4 { flex-direction: column; background: #081226; padding: 24px; gap: 16px; }
@@ -127,7 +142,9 @@
   .t4 .lower { display: flex; flex-direction: column; gap: 12px; flex-shrink: 0; }
   .t4 .title-bar { background: linear-gradient(90deg, #1d4ed8, #0f172a); border-left: 8px solid #f5b727; border-radius: 14px; padding: 14px 22px; }
   .t4 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; color: #ffd56b; -webkit-line-clamp: 2; }
-  .t4 .desc-bar { background: #111c33; border: 2px solid #334155; border-radius: 14px; padding: 14px 22px; }
+  .t4 .desc-bar { position: relative; background: #111c33; border: 2px solid #334155; border-radius: 14px; padding: 14px 48px; }
+  .t4 .red-q-open { top: 8px; left: 12px; font-size: 54px; }
+  .t4 .red-q-close { bottom: 2px; right: 12px; font-size: 54px; }
   .t4 .quote-text { font-size: 35px; font-weight: 700; line-height: 1.35; -webkit-line-clamp: 3; }
 
   /* 5. Light Editorial Card 10 Style */
@@ -136,19 +153,25 @@
   .t5 .kicker { font-size: 28px; font-weight: 900; color: #7f1d1d; }
   .t5 .rule { height: 3.5px; background: linear-gradient(90deg, #7f1d1d, #c59b27, #7f1d1d); }
   .t5 .heading-text { font-size: 46px; font-weight: 900; line-height: 1.18; color: #111827; -webkit-line-clamp: 2; }
-  .t5 .photo-wrap { width: 100%; height: 550px; border: 5px solid #7f1d1d; outline: 3px solid #c59b27; overflow: hidden; flex-shrink: 0; }
+  .t5 .photo-wrap { width: 100%; height: 535px; border: 5px solid #7f1d1d; outline: 3px solid #c59b27; overflow: hidden; flex-shrink: 0; }
   .t5 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+  .t5 .quote-wrap { position: relative; padding: 8px 48px; }
+  .t5 .red-q-open { top: 2px; left: 6px; font-size: 60px; }
+  .t5 .red-q-close { bottom: -4px; right: 6px; font-size: 60px; }
   .t5 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #1f2937; -webkit-line-clamp: 4; }
 
   /* 6. Split Top-Photo / Bottom Dark Slate */
   .t6 { flex-direction: column; background: #0c1526; }
-  .t6 .top-media { position: relative; width: 100%; height: 610px; overflow: hidden; flex-shrink: 0; }
+  .t6 .top-media { position: relative; width: 100%; height: 595px; overflow: hidden; flex-shrink: 0; }
   .t6 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t6 .logo-badge { position: absolute; top: 24px; right: 24px; }
   .t6 .divider { height: 8px; background: linear-gradient(90deg, #dc2626, #f5b727, #dc2626); flex-shrink: 0; }
-  .t6 .bottom-area { flex: 1; padding: 22px 34px 32px; display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
+  .t6 .bottom-area { flex: 1; padding: 20px 34px 30px; display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
   .t6 .badge { align-self: flex-start; background: #f5b727; color: #0c1526; padding: 6px 18px; border-radius: 8px; font-size: 24px; font-weight: 900; }
   .t6 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; color: #ffffff; -webkit-line-clamp: 2; }
+  .t6 .quote-wrap { position: relative; flex: 1; display: flex; align-items: center; padding: 6px 46px; }
+  .t6 .red-q-open { top: 4px; left: 6px; font-size: 60px; }
+  .t6 .red-q-close { bottom: 0; right: 6px; font-size: 60px; }
   .t6 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #e2e8f0; -webkit-line-clamp: 4; }
 
   /* 7. Full-Bleed Bottom Fade Poster */
@@ -159,26 +182,33 @@
   .t7 .bottom-bar { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 34px 38px; display: flex; flex-direction: column; gap: 14px; }
   .t7 .chip { align-self: flex-start; border: 2px solid #f5b727; color: #ffd56b; padding: 6px 18px; border-radius: 999px; font-size: 24px; font-weight: 800; }
   .t7 .heading-text { font-size: 48px; font-weight: 900; line-height: 1.18; -webkit-line-clamp: 2; }
+  .t7 .quote-wrap { position: relative; padding: 6px 48px; }
+  .t7 .red-q-open { top: 2px; left: 6px; font-size: 62px; }
+  .t7 .red-q-close { bottom: -4px; right: 6px; font-size: 62px; }
   .t7 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #f1f5f9; -webkit-line-clamp: 4; }
 
   /* 8. Crimson Alert Card */
   .t8 { flex-direction: column; background: #14070b; padding: 26px; gap: 14px; border: 8px solid #dc2626; }
   .t8 .header { display: flex; justify-content: space-between; align-items: center; }
   .t8 .alert { background: #dc2626; color: #fff; padding: 10px 22px; border-radius: 12px; font-size: 28px; font-weight: 900; }
-  .t8 .hero { width: 100%; height: 550px; border-radius: 18px; overflow: hidden; border: 2px solid #f5b727; flex-shrink: 0; }
+  .t8 .hero { width: 100%; height: 540px; border-radius: 18px; overflow: hidden; border: 2px solid #f5b727; flex-shrink: 0; }
   .t8 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t8 .panel { flex: 1; background: #220b12; border: 2px solid rgba(245,183,39,0.55); border-radius: 18px; padding: 18px 24px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+  .t8 .panel { position: relative; flex: 1; background: #220b12; border: 2px solid rgba(245,183,39,0.55); border-radius: 18px; padding: 18px 48px; display: flex; flex-direction: column; justify-content: center; gap: 10px; overflow: hidden; }
+  .t8 .red-q-open { top: 10px; left: 12px; font-size: 58px; }
+  .t8 .red-q-close { bottom: 2px; right: 12px; font-size: 58px; }
   .t8 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; color: #ffd56b; -webkit-line-clamp: 2; }
   .t8 .quote-text { font-size: 35px; font-weight: 700; line-height: 1.36; -webkit-line-clamp: 4; }
 
   /* 9. Gold Left-Stripe Card */
   .t9 { flex-direction: column; background: #0a111e; }
-  .t9 .media { position: relative; width: 100%; height: 675px; overflow: hidden; flex-shrink: 0; }
+  .t9 .media { position: relative; width: 100%; height: 660px; overflow: hidden; flex-shrink: 0; }
   .t9 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t9 .logo-badge { position: absolute; top: 24px; right: 24px; }
   .t9 .box { flex: 1; display: flex; background: #111c30; overflow: hidden; }
   .t9 .stripe { width: 18px; background: #f5b727; flex-shrink: 0; }
-  .t9 .text-col { flex: 1; padding: 22px 32px; display: flex; flex-direction: column; justify-content: center; gap: 12px; overflow: hidden; }
+  .t9 .text-col { position: relative; flex: 1; padding: 22px 52px; display: flex; flex-direction: column; justify-content: center; gap: 12px; overflow: hidden; }
+  .t9 .red-q-open { top: 14px; left: 14px; font-size: 62px; }
+  .t9 .red-q-close { bottom: 6px; right: 14px; font-size: 62px; }
   .t9 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; -webkit-line-clamp: 2; }
   .t9 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #e2e8f0; -webkit-line-clamp: 4; }
 
@@ -186,12 +216,14 @@
   .t10 { flex-direction: column; background: #0b1324; padding: 26px; gap: 14px; }
   .t10 .top-box { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #16223b; padding: 16px 22px; border-radius: 18px; border: 2px solid rgba(245,183,39,0.45); }
   .t10 .heading-text { flex: 1; font-size: 42px; font-weight: 900; line-height: 1.2; -webkit-line-clamp: 2; }
-  .t10 .mid { width: 100%; height: 610px; border-radius: 20px; overflow: hidden; flex-shrink: 0; }
+  .t10 .mid { width: 100%; height: 595px; border-radius: 20px; overflow: hidden; flex-shrink: 0; }
   .t10 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t10 .bot { flex: 1; background: #16223b; border-radius: 18px; padding: 18px 24px; display: flex; align-items: center; overflow: hidden; }
+  .t10 .bot { position: relative; flex: 1; background: #16223b; border-radius: 18px; padding: 18px 50px; display: flex; align-items: center; overflow: hidden; }
+  .t10 .red-q-open { top: 10px; left: 12px; font-size: 60px; }
+  .t10 .red-q-close { bottom: 2px; right: 12px; font-size: 60px; }
   .t10 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; -webkit-line-clamp: 4; }
 
-  /* 11. Glassmorphism Card (Mobile-Optimized Bold & Clear) */
+  /* 11. Glassmorphism Card */
   .t11 { background: #071022; }
   .t11 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t11 .top-bar { position: absolute; top: 26px; right: 26px; }
@@ -204,47 +236,30 @@
     backdrop-filter: blur(14px);
     border: 2.5px solid #f5b727;
     border-radius: 26px;
-    padding: 26px 30px;
+    padding: 26px 52px 26px 32px;
     display: flex;
     flex-direction: column;
     gap: 14px;
     box-shadow: 0 14px 36px rgba(0, 0, 0, 0.75);
   }
-  .t11 .tag {
-    align-self: flex-start;
-    background: #dc2626;
-    color: #ffffff;
-    padding: 6px 18px;
-    border-radius: 8px;
-    font-size: 25px;
-    font-weight: 900;
-    letter-spacing: 0.4px;
-  }
-  .t11 .heading-text {
-    font-size: 52px;
-    font-weight: 900;
-    line-height: 1.18;
-    color: #ffd54f;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
-    -webkit-line-clamp: 2;
-  }
-  .t11 .quote-text {
-    font-size: 38px;
-    font-weight: 700;
-    line-height: 1.36;
-    color: #ffffff;
-    -webkit-line-clamp: 4;
-  }
+  .t11 .tag { align-self: flex-start; background: #dc2626; color: #ffffff; padding: 6px 18px; border-radius: 8px; font-size: 25px; font-weight: 900; }
+  .t11 .heading-text { font-size: 52px; font-weight: 900; line-height: 1.18; color: #ffd54f; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65); -webkit-line-clamp: 2; }
+  .t11 .quote-wrap { position: relative; padding-left: 44px; }
+  .t11 .red-q-open { top: 2px; left: 0; font-size: 62px; }
+  .t11 .red-q-close { bottom: -16px; right: -22px; font-size: 62px; }
+  .t11 .quote-text { font-size: 38px; font-weight: 700; line-height: 1.36; color: #ffffff; -webkit-line-clamp: 4; }
 
-  /* 12. Framed Spotlight & Strip */
+  /* 12. Framed Spotlight & Strip (Balanced Bottom Strip + Big Red Quotes) */
   .t12 { flex-direction: column; background: #071226; padding: 26px 32px; gap: 14px; }
   .t12 .top-row { display: flex; justify-content: space-between; align-items: center; }
   .t12 .pill { background: #1d4ed8; color: #fff; padding: 8px 20px; border-radius: 12px; font-size: 26px; font-weight: 900; }
-  .t12 .frame { width: 100%; height: 605px; border-radius: 22px; overflow: hidden; border: 4px solid #f5b727; flex-shrink: 0; }
+  .t12 .frame { width: 100%; height: 555px; border-radius: 22px; overflow: hidden; border: 4px solid #f5b727; flex-shrink: 0; }
   .t12 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t12 .heading-text { font-size: 46px; font-weight: 900; line-height: 1.18; color: #ffd54f; text-align: center; -webkit-line-clamp: 2; }
-  .t12 .strip { flex: 1; background: #101f3d; border-radius: 18px; padding: 18px 24px; display: flex; align-items: center; overflow: hidden; }
-  .t12 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; -webkit-line-clamp: 4; }
+  .t12 .strip { position: relative; flex: 1; background: #101f3d; border: 2px solid rgba(245, 183, 39, 0.35); border-radius: 18px; padding: 22px 54px; display: flex; align-items: center; overflow: hidden; }
+  .t12 .red-q-open { top: 12px; left: 14px; font-size: 68px; }
+  .t12 .red-q-close { bottom: 4px; right: 14px; font-size: 68px; }
+  .t12 .quote-text { font-size: 40px; font-weight: 700; line-height: 1.38; color: #ffffff; -webkit-line-clamp: 4; }
 
   .compact-heading { font-size: 82% !important; line-height: 1.18 !important; }
   .compact-quote { font-size: 84% !important; line-height: 1.32 !important; }
@@ -263,9 +278,9 @@
         <div class="red-box"><div class="heading-text auto-heading">{{heading}}</div></div>
       </div>
       <div class="quote-box">
-        <span class="q-open">“</span>
+        <span class="red-q-open">“</span>
         <div class="quote-text auto-quote">{{quote}}</div>
-        <span class="q-close">”</span>
+        <span class="red-q-close">”</span>
       </div>
     </div>
   </div>
@@ -283,8 +298,9 @@
     </div>
     <div class="body-area">
       <div class="gold-line"></div>
-      <div class="big-q">“</div>
+      <span class="red-q-open">“</span>
       <div class="quote-text auto-quote">{{quote}}</div>
+      <span class="red-q-close">”</span>
       <div class="gold-line"></div>
     </div>
   </div>
@@ -298,7 +314,11 @@
       <div class="ribbon">ताज़ा अपडेट • CCN LOGIC</div>
       <div class="heading-text auto-heading">{{heading}}</div>
       <div class="gold-bar"></div>
-      <div class="quote-text auto-quote">{{quote}}</div>
+      <div class="quote-wrap">
+        <span class="red-q-open">“</span>
+        <div class="quote-text auto-quote">{{quote}}</div>
+        <span class="red-q-close">”</span>
+      </div>
     </div>
   </div>
 
@@ -311,7 +331,11 @@
     </div>
     <div class="lower">
       <div class="title-bar"><div class="heading-text auto-heading">{{heading}}</div></div>
-      <div class="desc-bar"><div class="quote-text auto-quote">{{quote}}</div></div>
+      <div class="desc-bar">
+        <span class="red-q-open">“</span>
+        <div class="quote-text auto-quote">{{quote}}</div>
+        <span class="red-q-close">”</span>
+      </div>
     </div>
   </div>
 
@@ -324,7 +348,11 @@
     <div class="rule"></div>
     <div class="heading-text auto-heading">{{heading}}</div>
     <div class="photo-wrap"><img class="main-photo" src="{{image_url}}" alt="News"></div>
-    <div class="quote-text auto-quote">{{quote}}</div>
+    <div class="quote-wrap">
+      <span class="red-q-open">“</span>
+      <div class="quote-text auto-quote">{{quote}}</div>
+      <span class="red-q-close">”</span>
+    </div>
     <div class="rule"></div>
   </div>
 
@@ -338,7 +366,11 @@
     <div class="bottom-area">
       <div class="badge">मुख्य समाचार</div>
       <div class="heading-text auto-heading">{{heading}}</div>
-      <div class="quote-text auto-quote">{{quote}}</div>
+      <div class="quote-wrap">
+        <span class="red-q-open">“</span>
+        <div class="quote-text auto-quote">{{quote}}</div>
+        <span class="red-q-close">”</span>
+      </div>
     </div>
   </div>
 
@@ -350,7 +382,11 @@
     <div class="bottom-bar">
       <div class="chip">मैच रिपोर्ट</div>
       <div class="heading-text auto-heading">{{heading}}</div>
-      <div class="quote-text auto-quote">{{quote}}</div>
+      <div class="quote-wrap">
+        <span class="red-q-open">“</span>
+        <div class="quote-text auto-quote">{{quote}}</div>
+        <span class="red-q-close">”</span>
+      </div>
     </div>
   </div>
 
@@ -362,8 +398,10 @@
     </div>
     <div class="hero"><img class="main-photo" src="{{image_url}}" alt="Alert"></div>
     <div class="panel">
+      <span class="red-q-open">“</span>
       <div class="heading-text auto-heading">{{heading}}</div>
       <div class="quote-text auto-quote">{{quote}}</div>
+      <span class="red-q-close">”</span>
     </div>
   </div>
 
@@ -376,8 +414,10 @@
     <div class="box">
       <div class="stripe"></div>
       <div class="text-col">
+        <span class="red-q-open">“</span>
         <div class="heading-text auto-heading">{{heading}}</div>
         <div class="quote-text auto-quote">{{quote}}</div>
+        <span class="red-q-close">”</span>
       </div>
     </div>
   </div>
@@ -389,7 +429,11 @@
       <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="mid"><img class="main-photo" src="{{image_url}}" alt="Bento"></div>
-    <div class="bot"><div class="quote-text auto-quote">{{quote}}</div></div>
+    <div class="bot">
+      <span class="red-q-open">“</span>
+      <div class="quote-text auto-quote">{{quote}}</div>
+      <span class="red-q-close">”</span>
+    </div>
   </div>
 
   <!-- 11 -->
@@ -399,7 +443,11 @@
     <div class="glass">
       <div class="tag">खेल हलचल</div>
       <div class="heading-text auto-heading">{{heading}}</div>
-      <div class="quote-text auto-quote">{{quote}}</div>
+      <div class="quote-wrap">
+        <span class="red-q-open">“</span>
+        <div class="quote-text auto-quote">{{quote}}</div>
+        <span class="red-q-close">”</span>
+      </div>
     </div>
   </div>
 
@@ -411,7 +459,11 @@
     </div>
     <div class="frame"><img class="main-photo" src="{{image_url}}" alt="Spotlight"></div>
     <div class="heading-text auto-heading">{{heading}}</div>
-    <div class="strip"><div class="quote-text auto-quote">{{quote}}</div></div>
+    <div class="strip">
+      <span class="red-q-open">“</span>
+      <div class="quote-text auto-quote">{{quote}}</div>
+      <span class="red-q-close">”</span>
+    </div>
   </div>
 
   <script>
