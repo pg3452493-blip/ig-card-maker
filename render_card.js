@@ -2,6 +2,8 @@ const fs = require("fs");
 const path = require("path");
 const puppeteer = require("puppeteer");
 
+const TOTAL_TEMPLATES = 12;
+
 function escapeHtml(str = "") {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -30,7 +32,20 @@ function findLogoPath(folderPath) {
   return null;
 }
 
-async function generateCard({ imageUrl, heading, quote, outputPath }) {
+function resolveTemplateId(explicitId) {
+  const envVal = explicitId ?? process.env.TEMPLATE_ID ?? process.env.TEMPLATE_INDEX;
+  if (envVal !== undefined && String(envVal).trim() !== "") {
+    const num = Number(envVal);
+    if (!Number.isNaN(num)) {
+      return ((((Math.floor(num) - 1) % TOTAL_TEMPLATES) + TOTAL_TEMPLATES) % TOTAL_TEMPLATES) + 1;
+    }
+  }
+
+  const seed = Number(process.env.GITHUB_RUN_NUMBER) || Math.floor(Date.now() / 1000);
+  return (seed % TOTAL_TEMPLATES) + 1;
+}
+
+async function generateCard({ imageUrl, heading, quote, outputPath, templateId }) {
   const templatePath = path.join(__dirname, "card.html");
   const logoPath = findLogoPath(__dirname);
   let logoUrl = "";
@@ -42,11 +57,13 @@ async function generateCard({ imageUrl, heading, quote, outputPath }) {
     logoUrl = `data:${mime};base64,${base64}`;
   }
 
+  const chosenTemplateId = resolveTemplateId(templateId);
   const safeImageUrl = (imageUrl && imageUrl.trim()) || logoUrl;
-  const safeHeading = (heading && heading.trim()) || "Cricket Update";
-  const safeQuote = (quote && quote.trim()) || "Latest match highlights and updates";
+  const safeHeading = (heading && heading.trim()) || "क्रिकेट अपडेट";
+  const safeQuote = (quote && quote.trim()) || "ताज़ा मैच हाइलाइट्स और बड़ी खबरें।";
 
   console.log("Inputs received:", {
+    templateId: chosenTemplateId,
     imageUrl: safeImageUrl.startsWith("data:") ? "[base64-fallback]" : safeImageUrl,
     heading: safeHeading,
     quote: safeQuote
@@ -55,12 +72,12 @@ async function generateCard({ imageUrl, heading, quote, outputPath }) {
   let html = fs.readFileSync(templatePath, "utf8");
 
   html = html
+    .replace(/\{\{template_id\}\}/g, String(chosenTemplateId))
     .replace(/\{\{image_url\}\}/g, escapeHtml(safeImageUrl))
     .replace(/\{\{logo_url\}\}/g, escapeHtml(logoUrl))
     .replace(/\{\{heading\}\}/g, escapeHtml(safeHeading))
     .replace(/\{\{quote\}\}/g, escapeHtml(safeQuote).replace(/\n/g, "<br>"));
 
-  // Agar image load fail ho toh fallback logo/image par switch kar de
   if (logoUrl) {
     html = html.replace(
       /<img\b([^>]*?)>/gi,
@@ -85,7 +102,6 @@ async function generateCard({ imageUrl, heading, quote, outputPath }) {
     await page.setViewport({ width: 1080, height: 1350, deviceScaleFactor: 1 });
     await page.setContent(html, { waitUntil: "networkidle2", timeout: 15000 });
 
-    // Webfonts aur images dono ke load hone ka wait (max 8s)
     await page.evaluate(async () => {
       const fontsReady = document.fonts && document.fonts.ready
         ? document.fonts.ready
@@ -117,11 +133,12 @@ async function generateCard({ imageUrl, heading, quote, outputPath }) {
 }
 
 if (require.main === module) {
-  const [, , imageUrl, heading, quote] = process.argv;
+  const [, , imageUrl, heading, quote, templateIdArg] = process.argv;
   generateCard({
     imageUrl,
     heading,
     quote,
+    templateId: templateIdArg,
     outputPath: path.join(__dirname, "output", "ig_card.png")
   })
     .then(() => console.log("Card generated successfully"))
