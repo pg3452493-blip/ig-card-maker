@@ -45,19 +45,19 @@
   .logo-badge {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    background: rgba(5, 11, 24, 0.92);
-    border: 2px solid #f5b727;
-    border-radius: 16px;
-    padding: 8px 16px 8px 8px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+    gap: 12px;
+    background: rgba(5, 11, 24, 0.94);
+    border: 2.5px solid #f5b727;
+    border-radius: 18px;
+    padding: 10px 18px 10px 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
     z-index: 20;
     flex-shrink: 0;
   }
 
   .logo-badge img {
-    width: 58px;
-    height: 58px;
+    width: 62px;
+    height: 62px;
     border-radius: 12px;
     object-fit: cover;
     display: block;
@@ -66,7 +66,7 @@
 
   .logo-label {
     font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 800;
     color: #ffd56b;
     letter-spacing: 0.6px;
@@ -75,143 +75,179 @@
 
   /* 1. Dark Navy + Circle + Red Heading Box + Quote Box */
   .t1 { flex-direction: column; background: linear-gradient(180deg, #091936 0%, #050e20 100%); }
-  .t1 .top-media { position: relative; width: 100%; height: 810px; overflow: hidden; background: #0d2247; flex-shrink: 0; }
+  .t1 .top-media { position: relative; width: 100%; height: 735px; overflow: hidden; background: #0d2247; flex-shrink: 0; }
   .t1 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t1 .logo-badge { position: absolute; top: 24px; right: 24px; }
-  .t1 .bottom-section { height: 540px; padding: 18px 36px 28px; display: flex; flex-direction: column; gap: 14px; background: linear-gradient(180deg, #081630 0%, #050c1c 100%); overflow: hidden; }
-  .t1 .header-row { display: flex; align-items: center; gap: 18px; flex-shrink: 0; }
+  .t1 .bottom-section { height: 615px; padding: 18px 32px 28px; display: flex; flex-direction: column; gap: 14px; background: linear-gradient(180deg, #081630 0%, #050c1c 100%); overflow: hidden; }
+  .t1 .header-row { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
   .t1 .player-circle { width: 112px; height: 112px; border-radius: 50%; padding: 4px; background: linear-gradient(135deg, #ef4444, #f5b727); flex-shrink: 0; overflow: hidden; }
   .t1 .player-circle img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 18%; transform: scale(1.15); border: 3px solid #07132b; display: block; }
-  .t1 .red-box { flex: 1; min-width: 0; height: 112px; background: linear-gradient(90deg, #b91c1c 0%, #dc2626 60%, #991b1b 100%); border: 2px solid #f5b727; border-radius: 18px; padding: 10px 22px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
-  .t1 .heading-text { font-size: 34px; font-weight: 800; line-height: 1.24; -webkit-line-clamp: 2; }
-  .t1 .quote-box { flex: 1; min-height: 0; background: rgba(13, 31, 65, 0.96); border: 2px solid rgba(245, 183, 39, 0.45); border-radius: 22px; padding: 16px 26px; position: relative; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
-  .t1 .q-open { position: absolute; top: 6px; left: 16px; font-size: 46px; line-height: 0.7; color: #ef4444; font-weight: 800; }
-  .t1 .q-close { position: absolute; bottom: 2px; right: 16px; font-size: 46px; line-height: 0.6; color: #ef4444; font-weight: 800; }
-  .t1 .quote-text { font-size: 30px; font-weight: 700; line-height: 1.38; color: #f8fafc; padding: 6px 26px; -webkit-line-clamp: 5; }
+  .t1 .red-box { flex: 1; min-width: 0; min-height: 124px; background: linear-gradient(90deg, #b91c1c 0%, #dc2626 60%, #991b1b 100%); border: 2.5px solid #f5b727; border-radius: 18px; padding: 12px 22px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+  .t1 .heading-text { font-size: 42px; font-weight: 900; line-height: 1.2; -webkit-line-clamp: 2; }
+  .t1 .quote-box { flex: 1; min-height: 0; background: rgba(13, 31, 65, 0.97); border: 2px solid rgba(245, 183, 39, 0.5); border-radius: 22px; padding: 18px 28px; position: relative; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+  .t1 .q-open { position: absolute; top: 8px; left: 16px; font-size: 50px; line-height: 0.7; color: #ef4444; font-weight: 900; }
+  .t1 .q-close { position: absolute; bottom: 2px; right: 16px; font-size: 50px; line-height: 0.6; color: #ef4444; font-weight: 900; }
+  .t1 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.35; color: #f8fafc; padding: 6px 26px; -webkit-line-clamp: 5; }
 
   /* 2. Gold Quote Spotlight */
   .t2 { flex-direction: column; background: linear-gradient(180deg, #071738 0%, #040d21 100%); }
-  .t2 .top-media { position: relative; width: 100%; height: 630px; overflow: hidden; flex-shrink: 0; }
+  .t2 .top-media { position: relative; width: 100%; height: 590px; overflow: hidden; flex-shrink: 0; }
   .t2 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t2 .grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4,13,33,0.12) 45%, #071738 100%); }
   .t2 .logo-badge { position: absolute; top: 24px; right: 24px; }
-  .t2 .pill-row { display: flex; align-items: center; gap: 16px; padding: 0 36px; margin-top: -42px; z-index: 10; flex-shrink: 0; }
+  .t2 .pill-row { display: flex; align-items: center; gap: 16px; padding: 0 34px; margin-top: -42px; z-index: 10; flex-shrink: 0; }
   .t2 .circle { width: 104px; height: 104px; border-radius: 50%; border: 4px solid #f5b727; overflow: hidden; flex-shrink: 0; }
   .t2 .circle img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t2 .pill { flex: 1; min-width: 0; background: #c81e1e; border: 2px solid #f5b727; border-radius: 14px; padding: 12px 20px; font-size: 30px; font-weight: 800; overflow: hidden; }
-  .t2 .heading-text { -webkit-line-clamp: 2; line-height: 1.22; }
-  .t2 .body-area { flex: 1; padding: 18px 44px 32px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
-  .t2 .gold-line { width: 82%; height: 3px; background: #f5b727; flex-shrink: 0; }
-  .t2 .big-q { font-size: 64px; line-height: 0.7; color: #f5b727; font-weight: 900; margin-top: 12px; }
-  .t2 .quote-text { font-size: 32px; font-weight: 700; line-height: 1.42; margin: 12px 0 16px; -webkit-line-clamp: 6; }
+  .t2 .pill { flex: 1; min-width: 0; background: #c81e1e; border: 2.5px solid #f5b727; border-radius: 16px; padding: 12px 22px; overflow: hidden; }
+  .t2 .heading-text { font-size: 40px; font-weight: 900; -webkit-line-clamp: 2; line-height: 1.2; }
+  .t2 .body-area { flex: 1; padding: 16px 38px 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+  .t2 .gold-line { width: 85%; height: 3.5px; background: #f5b727; flex-shrink: 0; }
+  .t2 .big-q { font-size: 68px; line-height: 0.7; color: #f5b727; font-weight: 900; margin-top: 12px; }
+  .t2 .quote-text { font-size: 38px; font-weight: 700; line-height: 1.38; margin: 12px 0 16px; -webkit-line-clamp: 5; }
 
   /* 3. Breaking News Slanted Ribbon */
   .t3 { background: #061024; }
   .t3 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t3 .overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,16,36,0.12) 32%, rgba(6,16,36,0.88) 68%, rgba(4,10,24,0.98) 100%); }
+  .t3 .overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,16,36,0.08) 28%, rgba(6,16,36,0.9) 62%, rgba(4,10,24,0.99) 100%); }
   .t3 .logo-badge { position: absolute; top: 24px; right: 24px; }
-  .t3 .content { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 40px 44px; display: flex; flex-direction: column; gap: 14px; }
-  .t3 .ribbon { align-self: flex-start; background: #dc2626; color: #fff; font-size: 25px; font-weight: 800; padding: 8px 24px; transform: skewX(-12deg); border-left: 6px solid #f5b727; }
-  .t3 .heading-text { font-size: 42px; font-weight: 900; line-height: 1.22; color: #ffd54f; -webkit-line-clamp: 3; }
+  .t3 .content { position: absolute; left: 0; right: 0; bottom: 0; padding: 32px 36px 40px; display: flex; flex-direction: column; gap: 14px; }
+  .t3 .ribbon { align-self: flex-start; background: #dc2626; color: #fff; font-size: 28px; font-weight: 900; padding: 8px 24px; transform: skewX(-10deg); border-left: 6px solid #f5b727; }
+  .t3 .heading-text { font-size: 52px; font-weight: 900; line-height: 1.18; color: #ffd54f; -webkit-line-clamp: 2; }
   .t3 .gold-bar { width: 100%; height: 4px; background: #f5b727; }
-  .t3 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; color: #f8fafc; -webkit-line-clamp: 4; }
+  .t3 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #f8fafc; -webkit-line-clamp: 4; }
 
   /* 4. TV Broadcast Lower-Third */
-  .t4 { flex-direction: column; background: #081226; padding: 26px; gap: 18px; }
+  .t4 { flex-direction: column; background: #081226; padding: 24px; gap: 16px; }
   .t4 .frame { position: relative; flex: 1; min-height: 0; border-radius: 22px; overflow: hidden; border: 3px solid #1e3a8a; }
   .t4 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t4 .tags { position: absolute; top: 22px; left: 22px; display: flex; gap: 12px; z-index: 15; }
-  .t4 .live { background: #dc2626; color: #fff; padding: 8px 16px; border-radius: 10px; font-size: 22px; font-weight: 800; }
-  .t4 .tag { background: rgba(15,23,42,0.9); color: #ffd56b; border: 1px solid #f5b727; padding: 8px 16px; border-radius: 10px; font-size: 22px; font-weight: 800; }
+  .t4 .live { background: #dc2626; color: #fff; padding: 8px 18px; border-radius: 10px; font-size: 24px; font-weight: 900; }
+  .t4 .tag { background: rgba(15,23,42,0.92); color: #ffd56b; border: 1.5px solid #f5b727; padding: 8px 18px; border-radius: 10px; font-size: 24px; font-weight: 800; }
   .t4 .logo-badge { position: absolute; top: 22px; right: 22px; }
   .t4 .lower { display: flex; flex-direction: column; gap: 12px; flex-shrink: 0; }
   .t4 .title-bar { background: linear-gradient(90deg, #1d4ed8, #0f172a); border-left: 8px solid #f5b727; border-radius: 14px; padding: 14px 22px; }
-  .t4 .heading-text { font-size: 35px; font-weight: 800; line-height: 1.24; color: #ffd56b; -webkit-line-clamp: 2; }
+  .t4 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; color: #ffd56b; -webkit-line-clamp: 2; }
   .t4 .desc-bar { background: #111c33; border: 2px solid #334155; border-radius: 14px; padding: 14px 22px; }
-  .t4 .quote-text { font-size: 28px; font-weight: 700; line-height: 1.38; -webkit-line-clamp: 3; }
+  .t4 .quote-text { font-size: 35px; font-weight: 700; line-height: 1.35; -webkit-line-clamp: 3; }
 
   /* 5. Light Editorial Card 10 Style */
-  .t5 { flex-direction: column; justify-content: space-between; background: #f6f3ec; color: #141414; padding: 34px 42px; }
+  .t5 { flex-direction: column; justify-content: space-between; background: #f6f3ec; color: #141414; padding: 30px 36px; gap: 12px; }
   .t5 .top-row { display: flex; justify-content: space-between; align-items: center; }
-  .t5 .kicker { font-size: 24px; font-weight: 800; color: #7f1d1d; }
-  .t5 .rule { height: 3px; background: linear-gradient(90deg, #7f1d1d, #c59b27, #7f1d1d); }
-  .t5 .heading-text { font-size: 38px; font-weight: 900; line-height: 1.22; color: #111827; -webkit-line-clamp: 2; }
-  .t5 .photo-wrap { width: 100%; height: 610px; border: 5px solid #7f1d1d; outline: 3px solid #c59b27; overflow: hidden; flex-shrink: 0; }
+  .t5 .kicker { font-size: 28px; font-weight: 900; color: #7f1d1d; }
+  .t5 .rule { height: 3.5px; background: linear-gradient(90deg, #7f1d1d, #c59b27, #7f1d1d); }
+  .t5 .heading-text { font-size: 46px; font-weight: 900; line-height: 1.18; color: #111827; -webkit-line-clamp: 2; }
+  .t5 .photo-wrap { width: 100%; height: 550px; border: 5px solid #7f1d1d; outline: 3px solid #c59b27; overflow: hidden; flex-shrink: 0; }
   .t5 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t5 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.42; color: #1f2937; -webkit-line-clamp: 4; }
+  .t5 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #1f2937; -webkit-line-clamp: 4; }
 
   /* 6. Split Top-Photo / Bottom Dark Slate */
   .t6 { flex-direction: column; background: #0c1526; }
-  .t6 .top-media { position: relative; width: 100%; height: 670px; overflow: hidden; flex-shrink: 0; }
+  .t6 .top-media { position: relative; width: 100%; height: 610px; overflow: hidden; flex-shrink: 0; }
   .t6 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t6 .logo-badge { position: absolute; top: 24px; right: 24px; }
   .t6 .divider { height: 8px; background: linear-gradient(90deg, #dc2626, #f5b727, #dc2626); flex-shrink: 0; }
-  .t6 .bottom-area { flex: 1; padding: 24px 38px 34px; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
-  .t6 .badge { align-self: flex-start; background: #f5b727; color: #0c1526; padding: 6px 18px; border-radius: 8px; font-size: 22px; font-weight: 900; }
-  .t6 .heading-text { font-size: 35px; font-weight: 800; line-height: 1.24; color: #ffffff; -webkit-line-clamp: 2; }
-  .t6 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; color: #cbd5e1; -webkit-line-clamp: 4; }
+  .t6 .bottom-area { flex: 1; padding: 22px 34px 32px; display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
+  .t6 .badge { align-self: flex-start; background: #f5b727; color: #0c1526; padding: 6px 18px; border-radius: 8px; font-size: 24px; font-weight: 900; }
+  .t6 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; color: #ffffff; -webkit-line-clamp: 2; }
+  .t6 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #e2e8f0; -webkit-line-clamp: 4; }
 
   /* 7. Full-Bleed Bottom Fade Poster */
   .t7 { background: #050811; }
   .t7 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t7 .fade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,17,0.15) 35%, rgba(5,8,17,0.92) 72%, #050811 100%); }
-  .t7 .top-bar { position: absolute; top: 28px; left: 28px; right: 28px; display: flex; justify-content: flex-end; }
-  .t7 .bottom-bar { position: absolute; left: 0; right: 0; bottom: 0; padding: 32px 38px 42px; display: flex; flex-direction: column; gap: 14px; }
-  .t7 .chip { align-self: flex-start; border: 2px solid #f5b727; color: #ffd56b; padding: 6px 18px; border-radius: 999px; font-size: 22px; font-weight: 800; }
-  .t7 .heading-text { font-size: 40px; font-weight: 900; line-height: 1.22; -webkit-line-clamp: 2; }
-  .t7 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; color: #e2e8f0; -webkit-line-clamp: 4; }
+  .t7 .fade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,17,0.12) 30%, rgba(5,8,17,0.92) 66%, #050811 100%); }
+  .t7 .top-bar { position: absolute; top: 26px; left: 26px; right: 26px; display: flex; justify-content: flex-end; }
+  .t7 .bottom-bar { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 34px 38px; display: flex; flex-direction: column; gap: 14px; }
+  .t7 .chip { align-self: flex-start; border: 2px solid #f5b727; color: #ffd56b; padding: 6px 18px; border-radius: 999px; font-size: 24px; font-weight: 800; }
+  .t7 .heading-text { font-size: 48px; font-weight: 900; line-height: 1.18; -webkit-line-clamp: 2; }
+  .t7 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #f1f5f9; -webkit-line-clamp: 4; }
 
   /* 8. Crimson Alert Card */
-  .t8 { flex-direction: column; background: #14070b; padding: 28px; gap: 16px; border: 8px solid #dc2626; }
+  .t8 { flex-direction: column; background: #14070b; padding: 26px; gap: 14px; border: 8px solid #dc2626; }
   .t8 .header { display: flex; justify-content: space-between; align-items: center; }
-  .t8 .alert { background: #dc2626; color: #fff; padding: 10px 22px; border-radius: 12px; font-size: 26px; font-weight: 900; }
-  .t8 .hero { width: 100%; height: 610px; border-radius: 18px; overflow: hidden; border: 2px solid #f5b727; flex-shrink: 0; }
+  .t8 .alert { background: #dc2626; color: #fff; padding: 10px 22px; border-radius: 12px; font-size: 28px; font-weight: 900; }
+  .t8 .hero { width: 100%; height: 550px; border-radius: 18px; overflow: hidden; border: 2px solid #f5b727; flex-shrink: 0; }
   .t8 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t8 .panel { flex: 1; background: #220b12; border: 2px solid rgba(245,183,39,0.5); border-radius: 18px; padding: 20px 26px; display: flex; flex-direction: column; gap: 12px; overflow: hidden; }
-  .t8 .heading-text { font-size: 35px; font-weight: 800; line-height: 1.24; color: #ffd56b; -webkit-line-clamp: 2; }
-  .t8 .quote-text { font-size: 28px; font-weight: 700; line-height: 1.4; -webkit-line-clamp: 4; }
+  .t8 .panel { flex: 1; background: #220b12; border: 2px solid rgba(245,183,39,0.55); border-radius: 18px; padding: 18px 24px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+  .t8 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; color: #ffd56b; -webkit-line-clamp: 2; }
+  .t8 .quote-text { font-size: 35px; font-weight: 700; line-height: 1.36; -webkit-line-clamp: 4; }
 
   /* 9. Gold Left-Stripe Card */
   .t9 { flex-direction: column; background: #0a111e; }
-  .t9 .media { position: relative; width: 100%; height: 730px; overflow: hidden; flex-shrink: 0; }
+  .t9 .media { position: relative; width: 100%; height: 675px; overflow: hidden; flex-shrink: 0; }
   .t9 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
   .t9 .logo-badge { position: absolute; top: 24px; right: 24px; }
   .t9 .box { flex: 1; display: flex; background: #111c30; overflow: hidden; }
-  .t9 .stripe { width: 16px; background: #f5b727; flex-shrink: 0; }
-  .t9 .text-col { flex: 1; padding: 24px 34px; display: flex; flex-direction: column; justify-content: center; gap: 12px; overflow: hidden; }
-  .t9 .heading-text { font-size: 35px; font-weight: 800; line-height: 1.24; -webkit-line-clamp: 2; }
-  .t9 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; color: #cbd5e1; -webkit-line-clamp: 4; }
+  .t9 .stripe { width: 18px; background: #f5b727; flex-shrink: 0; }
+  .t9 .text-col { flex: 1; padding: 22px 32px; display: flex; flex-direction: column; justify-content: center; gap: 12px; overflow: hidden; }
+  .t9 .heading-text { font-size: 44px; font-weight: 900; line-height: 1.2; -webkit-line-clamp: 2; }
+  .t9 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; color: #e2e8f0; -webkit-line-clamp: 4; }
 
   /* 10. Dual-Tone Bento Card */
-  .t10 { flex-direction: column; background: #0b1324; padding: 28px; gap: 16px; }
-  .t10 .top-box { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #16223b; padding: 18px 24px; border-radius: 18px; border: 2px solid rgba(245,183,39,0.4); }
-  .t10 .heading-text { flex: 1; font-size: 33px; font-weight: 800; line-height: 1.24; -webkit-line-clamp: 2; }
-  .t10 .mid { width: 100%; height: 670px; border-radius: 20px; overflow: hidden; flex-shrink: 0; }
+  .t10 { flex-direction: column; background: #0b1324; padding: 26px; gap: 14px; }
+  .t10 .top-box { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #16223b; padding: 16px 22px; border-radius: 18px; border: 2px solid rgba(245,183,39,0.45); }
+  .t10 .heading-text { flex: 1; font-size: 42px; font-weight: 900; line-height: 1.2; -webkit-line-clamp: 2; }
+  .t10 .mid { width: 100%; height: 610px; border-radius: 20px; overflow: hidden; flex-shrink: 0; }
   .t10 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t10 .bot { flex: 1; background: #16223b; border-radius: 18px; padding: 20px 26px; display: flex; align-items: center; overflow: hidden; }
-  .t10 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; -webkit-line-clamp: 4; }
+  .t10 .bot { flex: 1; background: #16223b; border-radius: 18px; padding: 18px 24px; display: flex; align-items: center; overflow: hidden; }
+  .t10 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; -webkit-line-clamp: 4; }
 
-  /* 11. Glassmorphism Card */
+  /* 11. Glassmorphism Card (Mobile-Optimized Bold & Clear) */
   .t11 { background: #071022; }
   .t11 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t11 .top-bar { position: absolute; top: 28px; right: 28px; }
-  .t11 .glass { position: absolute; left: 34px; right: 34px; bottom: 34px; background: rgba(10, 22, 46, 0.85); backdrop-filter: blur(12px); border: 2px solid rgba(255, 213, 107, 0.55); border-radius: 26px; padding: 28px 32px; display: flex; flex-direction: column; gap: 14px; }
-  .t11 .tag { align-self: flex-start; background: #dc2626; color: #fff; padding: 6px 16px; border-radius: 8px; font-size: 22px; font-weight: 800; }
-  .t11 .heading-text { font-size: 37px; font-weight: 800; line-height: 1.24; color: #ffd56b; -webkit-line-clamp: 2; }
-  .t11 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; -webkit-line-clamp: 4; }
+  .t11 .top-bar { position: absolute; top: 26px; right: 26px; }
+  .t11 .glass {
+    position: absolute;
+    left: 28px;
+    right: 28px;
+    bottom: 28px;
+    background: rgba(6, 15, 34, 0.92);
+    backdrop-filter: blur(14px);
+    border: 2.5px solid #f5b727;
+    border-radius: 26px;
+    padding: 26px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.75);
+  }
+  .t11 .tag {
+    align-self: flex-start;
+    background: #dc2626;
+    color: #ffffff;
+    padding: 6px 18px;
+    border-radius: 8px;
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+  }
+  .t11 .heading-text {
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.18;
+    color: #ffd54f;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+    -webkit-line-clamp: 2;
+  }
+  .t11 .quote-text {
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.36;
+    color: #ffffff;
+    -webkit-line-clamp: 4;
+  }
 
   /* 12. Framed Spotlight & Strip */
-  .t12 { flex-direction: column; background: #071226; padding: 28px 34px; gap: 16px; }
+  .t12 { flex-direction: column; background: #071226; padding: 26px 32px; gap: 14px; }
   .t12 .top-row { display: flex; justify-content: space-between; align-items: center; }
-  .t12 .pill { background: #1d4ed8; color: #fff; padding: 8px 20px; border-radius: 12px; font-size: 24px; font-weight: 800; }
-  .t12 .frame { width: 100%; height: 670px; border-radius: 22px; overflow: hidden; border: 4px solid #f5b727; flex-shrink: 0; }
+  .t12 .pill { background: #1d4ed8; color: #fff; padding: 8px 20px; border-radius: 12px; font-size: 26px; font-weight: 900; }
+  .t12 .frame { width: 100%; height: 605px; border-radius: 22px; overflow: hidden; border: 4px solid #f5b727; flex-shrink: 0; }
   .t12 .main-photo { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
-  .t12 .heading-text { font-size: 37px; font-weight: 800; line-height: 1.24; color: #ffd56b; text-align: center; -webkit-line-clamp: 2; }
-  .t12 .strip { flex: 1; background: #101f3d; border-radius: 18px; padding: 18px 26px; display: flex; align-items: center; overflow: hidden; }
-  .t12 .quote-text { font-size: 29px; font-weight: 700; line-height: 1.4; -webkit-line-clamp: 4; }
+  .t12 .heading-text { font-size: 46px; font-weight: 900; line-height: 1.18; color: #ffd54f; text-align: center; -webkit-line-clamp: 2; }
+  .t12 .strip { flex: 1; background: #101f3d; border-radius: 18px; padding: 18px 24px; display: flex; align-items: center; overflow: hidden; }
+  .t12 .quote-text { font-size: 36px; font-weight: 700; line-height: 1.36; -webkit-line-clamp: 4; }
 
-  .compact-heading { font-size: 84% !important; line-height: 1.2 !important; }
-  .compact-quote { font-size: 85% !important; line-height: 1.34 !important; }
+  .compact-heading { font-size: 82% !important; line-height: 1.18 !important; }
+  .compact-quote { font-size: 84% !important; line-height: 1.32 !important; }
 </style>
 </head>
 <body data-template="{{template_id}}">
@@ -391,10 +427,10 @@
       activeCard.classList.add('active');
 
       activeCard.querySelectorAll('.auto-heading').forEach((el) => {
-        if (el.textContent.trim().length > 42) el.classList.add('compact-heading');
+        if (el.textContent.trim().length > 52) el.classList.add('compact-heading');
       });
       activeCard.querySelectorAll('.auto-quote').forEach((el) => {
-        if (el.textContent.trim().length > 155) el.classList.add('compact-quote');
+        if (el.textContent.trim().length > 175) el.classList.add('compact-quote');
       });
     })();
   </script>
