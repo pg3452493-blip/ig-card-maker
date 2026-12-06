@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const puppeteer = require("puppeteer");
 
-const TOTAL_TEMPLATES = 12;
+const TOTAL_TEMPLATES = 14;
 
 function escapeHtml(str = "") {
   return String(str)
@@ -75,7 +75,7 @@ async function generateCard({ imageUrl, heading, quote, outputPath, templateId }
     .replace(/\{\{template_id\}\}/g, String(chosenTemplateId))
     .replace(/\{\{image_url\}\}/g, escapeHtml(safeImageUrl))
     .replace(/\{\{logo_url\}\}/g, escapeHtml(logoUrl))
-    .replace(/\{\{heading\}\}/g, escapeHtml(safeHeading))
+    .replace(/\{\{heading\}\}/g, escapeHtml(safeHeading).replace(/\n/g, "<br>"))
     .replace(/\{\{quote\}\}/g, escapeHtml(safeQuote).replace(/\n/g, "<br>"));
 
   if (logoUrl) {
