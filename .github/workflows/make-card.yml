@@ -55,7 +55,15 @@ jobs:
           if [ -z "$QUOTE_TXT" ]; then
             QUOTE_TXT="ताज़ा मैच हाइलाइट्स और बड़ी खबरें।"
           fi
-          node render_card.js "$IMG_URL" "$HEADING_TXT" "$QUOTE_TXT"
+
+          T_ID="${TEMPLATE_ID}"
+          if [ -z "$T_ID" ]; then
+            T_ID=$(( ( (${GITHUB_RUN_NUMBER:-1} - 1) % 14 ) + 1 ))
+          fi
+          export TEMPLATE_ID="$T_ID"
+          echo "Using Template ID: $TEMPLATE_ID"
+
+          node render_card.js "$IMG_URL" "$HEADING_TXT" "$QUOTE_TXT" "$TEMPLATE_ID"
 
       - name: Upload IG Card Artifact
         if: always()
