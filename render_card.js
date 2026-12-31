@@ -3,6 +3,8 @@ const path = require("path");
 const puppeteer = require("puppeteer");
 
 const TOTAL_TEMPLATES = 14;
+const NEW_LOGO_URL =
+  "https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg";
 
 function escapeHtml(str = "") {
   return String(str)
@@ -48,15 +50,16 @@ function resolveTemplateId(explicitId) {
 async function generateCard({ imageUrl, heading, quote, outputPath, templateId }) {
   const templatePath = path.join(__dirname, "card.html");
   const logoPath = findLogoPath(__dirname);
-  let logoUrl = "";
+  let fallbackLogoUrl = "";
 
   if (logoPath) {
     const ext = path.extname(logoPath).toLowerCase().replace(".", "");
     const mime = ext === "png" ? "image/png" : ext === "webp" ? "image/webp" : "image/jpeg";
     const base64 = fs.readFileSync(logoPath).toString("base64");
-    logoUrl = `data:${mime};base64,${base64}`;
+    fallbackLogoUrl = `data:${mime};base64,${base64}`;
   }
 
+  const logoUrl = NEW_LOGO_URL || fallbackLogoUrl;
   const chosenTemplateId = resolveTemplateId(templateId);
   const safeImageUrl = (imageUrl && imageUrl.trim()) || logoUrl;
   const safeHeading = (heading && heading.trim()) || "क्रिकेट अपडेट";
@@ -78,12 +81,13 @@ async function generateCard({ imageUrl, heading, quote, outputPath, templateId }
     .replace(/\{\{heading\}\}/g, escapeHtml(safeHeading).replace(/\n/g, "<br>"))
     .replace(/\{\{quote\}\}/g, escapeHtml(safeQuote).replace(/\n/g, "<br>"));
 
-  if (logoUrl) {
+  const onerrorSrc = fallbackLogoUrl || NEW_LOGO_URL;
+  if (onerrorSrc) {
     html = html.replace(
       /<img\b([^>]*?)>/gi,
       (match, attrs) => {
         if (/onerror=/i.test(attrs)) return match;
-        return `<img${attrs} onerror="this.onerror=null;this.src='${logoUrl}';">`;
+        return `<img${attrs} onerror="this.onerror=null;this.src='${onerrorSrc}';">`;
       }
     );
   }
