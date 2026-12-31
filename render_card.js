@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const puppeteer = require("puppeteer");
 
-const TOTAL_TEMPLATES = 14;
+const TOTAL_TEMPLATES = 17;
 const NEW_LOGO_URL =
   "https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg";
 
