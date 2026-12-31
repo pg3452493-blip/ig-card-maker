@@ -6,7 +6,7 @@
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap');
 
-- {
+  *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -398,12 +398,8 @@
     display: inline-block;
     text-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
   }
-  .t14 .q-mark-open {
-    margin-right: 8px;
-  }
-  .t14 .q-mark-close {
-    margin-left: 8px;
-  }
+  .t14 .q-mark-open { margin-right: 8px; }
+  .t14 .q-mark-close { margin-left: 8px; }
   .t14 .quote-text {
     display: inline;
     font-size: 46px;
@@ -448,6 +444,261 @@
     display: block;
   }
 
+  /* 15. Jagran Style: Black Top Headline + Red Strip + Bottom Player */
+  .t15 {
+    flex-direction: column;
+    background: #0a0b0e;
+    color: #ffffff;
+  }
+  .t15 .top-panel {
+    position: relative;
+    height: 565px;
+    padding: 36px 40px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    background: radial-gradient(circle at 50% 15%, #1d222d 0%, #090a0d 72%);
+    flex-shrink: 0;
+    z-index: 10;
+  }
+  .t15 .corner-tag {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    color: #0b0f19;
+    padding: 16px 26px 22px 24px;
+    border-bottom-right-radius: 26px;
+    font-size: 24px;
+    font-weight: 900;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+    z-index: 20;
+  }
+  .t15 .logo-badge {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+  }
+  .t15 .heading-text {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 1.24;
+    color: #ffffff;
+    -webkit-line-clamp: 3;
+    max-width: 1000px;
+  }
+  .t15 .red-strip {
+    background: #dc2626;
+    color: #ffffff;
+    padding: 12px 34px;
+    border-radius: 4px;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.22;
+    max-width: 980px;
+    -webkit-line-clamp: 2;
+    box-shadow: 0 10px 26px rgba(220, 38, 38, 0.35);
+  }
+  .t15 .photo-stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .t15 .photo-stage::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 90px;
+    background: linear-gradient(180deg, #090a0d 0%, rgba(9, 10, 13, 0) 100%);
+    z-index: 5;
+    pointer-events: none;
+  }
+  .t15 .main-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 12%;
+    display: block;
+  }
+
+  /* 16. Punjab Kesari Style: Watermark + Left Quote & Subhead + Right Cutout */
+  .t16 {
+    background: #f4f3ef;
+    color: #0b0d12;
+  }
+  .t16 .wm-bg {
+    position: absolute;
+    inset: -20px;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    color: rgba(15, 23, 42, 0.08);
+    word-spacing: 8px;
+    pointer-events: none;
+    z-index: 1;
+    user-select: none;
+  }
+  .t16 .logo-badge {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    z-index: 25;
+  }
+  .t16 .left-col {
+    position: relative;
+    width: 660px;
+    height: 100%;
+    padding: 40px 24px 36px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 28px;
+    z-index: 10;
+  }
+  .t16 .inline-quote-box {
+    position: relative;
+    padding-top: 8px;
+  }
+  .t16 .q-mark-inline {
+    color: #0b0d12;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 104px;
+    font-weight: 900;
+    line-height: 0.4;
+    letter-spacing: -6px;
+    vertical-align: -20px;
+    display: inline-block;
+  }
+  .t16 .q-mark-open { margin-right: 10px; }
+  .t16 .q-mark-close { margin-left: 10px; }
+  .t16 .quote-text {
+    display: inline;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.26;
+    color: #0b0d12;
+  }
+  .t16 .sub-block {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 12px;
+  }
+  .t16 .sub-heading {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.26;
+    color: #991b1b;
+    -webkit-line-clamp: 3;
+  }
+  .t16 .source-tag {
+    font-size: 25px;
+    font-weight: 800;
+    color: #334155;
+  }
+  .t16 .right-player {
+    position: absolute;
+    top: 130px;
+    right: 0;
+    bottom: 0;
+    width: 560px;
+    z-index: 6;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .t16 .main-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+
+  /* 17. Z Bharat Style: Crimson Quote + Red Border + Bottom Player */
+  .t17 {
+    flex-direction: column;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 58%, #e2e8f0 100%);
+    color: #0f172a;
+    border: 10px solid #be123c;
+  }
+  .t17 .top-header {
+    padding: 24px 34px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-shrink: 0;
+    z-index: 15;
+  }
+  .t17 .quote-hero-mark {
+    color: #be123c;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 150px;
+    font-weight: 900;
+    line-height: 0.55;
+    letter-spacing: -10px;
+  }
+  .t17 .quote-body-block {
+    padding: 4px 40px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+    z-index: 12;
+  }
+  .t17 .quote-text {
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 1.28;
+    color: #090d16;
+    -webkit-line-clamp: 4;
+  }
+  .t17 .speaker-line {
+    font-size: 36px;
+    font-weight: 900;
+    color: #be123c;
+    line-height: 1.25;
+  }
+  .t17 .sub-note {
+    font-size: 27px;
+    font-weight: 700;
+    color: #334155;
+    line-height: 1.35;
+    -webkit-line-clamp: 2;
+  }
+  .t17 .player-stage {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    margin-top: 6px;
+    overflow: hidden;
+  }
+  .t17 .player-stage::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 125px;
+    background: linear-gradient(180deg, #f8fafc 0%, rgba(248, 250, 252, 0) 100%);
+    z-index: 5;
+    pointer-events: none;
+  }
+  .t17 .main-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 14%;
+    display: block;
+  }
+
   .compact-heading { font-size: 84% !important; line-height: 1.28 !important; }
   .compact-quote { font-size: 86% !important; line-height: 1.32 !important; }
 </style>
@@ -457,7 +708,7 @@
   <div class="card t1" data-id="1">
     <div class="top-media">
       <img class="main-photo" src="{{image_url}}" alt="Cricket News">
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="bottom-section">
       <div class="header-row">
@@ -477,7 +728,7 @@
     <div class="top-media">
       <img class="main-photo" src="{{image_url}}" alt="Player">
       <div class="grad"></div>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="pill-row">
       <div class="circle"><img src="{{image_url}}" alt="Player"></div>
@@ -496,7 +747,7 @@
   <div class="card t3" data-id="3">
     <img class="main-photo" src="{{image_url}}" alt="Breaking News">
     <div class="overlay"></div>
-    <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+    <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     <div class="content">
       <div class="ribbon">ताज़ा अपडेट • CCN LOGIC</div>
       <div class="heading-text auto-heading">{{heading}}</div>
@@ -514,7 +765,7 @@
     <div class="frame">
       <img class="main-photo" src="{{image_url}}" alt="Broadcast">
       <div class="tags"><span class="live">● LIVE</span><span class="tag">क्रिकेट अपडेट</span></div>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="lower">
       <div class="title-bar"><div class="heading-text auto-heading">{{heading}}</div></div>
@@ -530,7 +781,7 @@
   <div class="card t5" data-id="5">
     <div class="top-row">
       <span class="kicker">क्रिकेट विशेष</span>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="rule"></div>
     <div class="heading-text auto-heading">{{heading}}</div>
@@ -547,7 +798,7 @@
   <div class="card t6" data-id="6">
     <div class="top-media">
       <img class="main-photo" src="{{image_url}}" alt="Action">
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="divider"></div>
     <div class="bottom-area">
@@ -565,7 +816,7 @@
   <div class="card t7" data-id="7">
     <img class="main-photo" src="{{image_url}}" alt="Poster">
     <div class="fade"></div>
-    <div class="top-bar"><div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div></div>
+    <div class="top-bar"><div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div></div>
     <div class="bottom-bar">
       <div class="chip">मैच रिपोर्ट</div>
       <div class="heading-text auto-heading">{{heading}}</div>
@@ -581,7 +832,7 @@
   <div class="card t8" data-id="8">
     <div class="header">
       <span class="alert">बड़ी खबर</span>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="hero"><img class="main-photo" src="{{image_url}}" alt="Alert"></div>
     <div class="panel">
@@ -596,7 +847,7 @@
   <div class="card t9" data-id="9">
     <div class="media">
       <img class="main-photo" src="{{image_url}}" alt="Highlight">
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="box">
       <div class="stripe"></div>
@@ -613,7 +864,7 @@
   <div class="card t10" data-id="10">
     <div class="top-box">
       <div class="heading-text auto-heading">{{heading}}</div>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="mid"><img class="main-photo" src="{{image_url}}" alt="Bento"></div>
     <div class="bot">
@@ -626,7 +877,7 @@
   <!-- 11 -->
   <div class="card t11" data-id="11">
     <img class="main-photo" src="{{image_url}}" alt="Glass BG">
-    <div class="top-bar"><div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div></div>
+    <div class="top-bar"><div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div></div>
     <div class="glass">
       <div class="tag">खेल हलचल</div>
       <div class="heading-text auto-heading">{{heading}}</div>
@@ -642,7 +893,7 @@
   <div class="card t12" data-id="12">
     <div class="top-row">
       <span class="pill">विशेष विश्लेषण</span>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="frame"><img class="main-photo" src="{{image_url}}" alt="Spotlight"></div>
     <div class="heading-text auto-heading">{{heading}}</div>
@@ -657,7 +908,7 @@
   <div class="card t13" data-id="13">
     <div class="top-header">
       <span class="quote-hero-mark">“</span>
-      <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     </div>
     <div class="quote-body-block">
       <div class="quote-text auto-quote">{{quote}}</div>
@@ -687,7 +938,7 @@
       CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
       CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
     </div>
-    <div class="logo-badge"><img src="https://ccnlogic.com/wp-content/uploads/2026/12/cropped-WhatsApp-Image-2026-12-16-at-12.11.40-AM-1.jpeg" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+    <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
     <div class="left-col">
       <div class="inline-quote-box">
         <span class="q-mark-inline q-mark-open">“</span>
@@ -704,10 +955,74 @@
     </div>
   </div>
 
+  <!-- 15 (Jagran Style: Black Headline + Red Strip + Player) -->
+  <div class="card t15" data-id="15">
+    <div class="top-panel">
+      <div class="corner-tag">CCN LOGIC</div>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+      <div class="heading-text auto-heading">{{heading}}</div>
+      <div class="red-strip auto-quote">{{quote}}</div>
+    </div>
+    <div class="photo-stage">
+      <img class="main-photo" src="{{image_url}}" alt="Player">
+    </div>
+  </div>
+
+  <!-- 16 (Punjab Kesari Style: Watermark + Left Quote & Subhead + Right Player) -->
+  <div class="card t16" data-id="16">
+    <div class="wm-bg" aria-hidden="true">
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+      CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC CCN LOGIC
+    </div>
+    <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+    <div class="left-col">
+      <div class="inline-quote-box">
+        <span class="q-mark-inline q-mark-open">“</span>
+        <span class="quote-text auto-quote">{{quote}}</span>
+        <span class="q-mark-inline q-mark-close">”</span>
+      </div>
+      <div class="sub-block">
+        <div class="sub-heading auto-heading">{{heading}}</div>
+        <div class="source-tag">ccnlogic.com</div>
+      </div>
+    </div>
+    <div class="right-player">
+      <img class="main-photo" src="{{image_url}}" alt="Player">
+    </div>
+  </div>
+
+  <!-- 17 (Z Bharat Style: Crimson Quote + Red Border + Bottom Player) -->
+  <div class="card t17" data-id="17">
+    <div class="top-header">
+      <span class="quote-hero-mark">“</span>
+      <div class="logo-badge"><img src="{{logo_url}}" alt="Logo"><span class="logo-label">CCN LOGIC</span></div>
+    </div>
+    <div class="quote-body-block">
+      <div class="quote-text auto-quote">{{quote}}</div>
+      <div class="speaker-line auto-heading">- {{heading}}</div>
+      <div class="sub-note">ताज़ा क्रिकेट अपडेट • CCN LOGIC</div>
+    </div>
+    <div class="player-stage">
+      <img class="main-photo" src="{{image_url}}" alt="Player">
+    </div>
+  </div>
+
   <script>
     (function activateAndFitCard() {
       const rawId = Number(document.body.getAttribute('data-template'));
-      const total = 14;
+      const total = 17;
       const activeId = (!Number.isNaN(rawId) && rawId >= 1 && rawId <= total) ? rawId : 1;
 
       const cards = document.querySelectorAll('.card');
